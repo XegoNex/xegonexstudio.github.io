@@ -116,6 +116,7 @@ class ScrollReveal {
       return;
     }
 
+    const isMobile = window.innerWidth < 768;
     this.observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -124,7 +125,7 @@ class ScrollReveal {
           this.observer.unobserve(entry.target);
         });
       },
-      { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+      { threshold: isMobile ? 0.05 : 0.15, rootMargin: isMobile ? '0px' : '0px 0px -40px 0px' }
     );
 
     this.elements.forEach((el) => this.observer.observe(el));
