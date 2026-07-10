@@ -125,7 +125,7 @@ class ScrollReveal {
           this.observer.unobserve(entry.target);
         });
       },
-      { threshold: isMobile ? 0.05 : 0.15, rootMargin: isMobile ? '0px' : '0px 0px -40px 0px' }
+      { threshold: isMobile ? 0.01 : 0.15, rootMargin: isMobile ? '0px' : '0px 0px -40px 0px' }
     );
 
     this.elements.forEach((el) => this.observer.observe(el));
