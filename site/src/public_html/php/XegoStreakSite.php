@@ -252,7 +252,7 @@ final class XegoStreakSite
             ], 'Скачать')->render(),
         ]))->render())->render();
 
-        return (new HtmlBuilder())->tag('div', ['class' => 'spec-meta'], $price . $photos . $version . $download)->render();
+        return (new HtmlBuilder())->tag('div', ['class' => 'spec-meta'], $price . $version . $download)->render();
     }
 
     private function buildGallery(): string

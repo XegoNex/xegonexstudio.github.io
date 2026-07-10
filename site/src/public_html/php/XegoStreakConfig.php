@@ -9,7 +9,6 @@ final class XegoStreakConfig
     public const DESCRIPTION = 'XegoStreak превращает ежедневный вход на сервер в увлекательную систему наград и игровых серий, мотивируя игроков возвращаться каждый день.';
     public const PLUGIN_NAME = 'XegoStreak';
     public const LOGO = 'plugins/XegoStrike (1).png';
-    public const PHOTOS_URL = 'https://xegonex.github.io/xegostreak/';
     public const DOWNLOAD_URL = 'https://drive.google.com/file/d/16o9iS8nwGldI_Vx_SiAA-Rg80NnnioiE/view?usp=sharing';
     public const HOME_URL = '../';
     public const YEAR = 2026;
